@@ -1,0 +1,279 @@
+nav {
+  padding: 32px 150px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+nav .links {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+header {
+  padding: 52px 60px;
+}
+
+button {
+  border: none;
+  padding: 9px 26px;
+  font-family: DM Sans;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 15px;
+  color: #fff;
+  line-height: 27.75px;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  background-color: #1400FF;
+  border-radius: 46px;
+}
+
+input {
+  width: 545px;
+  height: 50px;
+  opacity: 1;
+  border-width: 1px;
+  gap: 10px;
+  padding-top: 12px;
+  padding-right: 20px;
+  padding-bottom: 12px;
+  padding-left: 20px;
+  border: 1px solid #E0E0E0;
+  background-color: #000312;
+}
+
+.third {
+  display: flex;
+  align-items: center;
+  padding: 156px 50px;
+  gap: 40px;
+}
+.third .thirdtext {
+  display: flex;
+  flex-direction: column;
+  gap: 46px;
+}
+.third p {
+  font-family: Montserrat;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 24px;
+  color: #fff;
+  line-height: 100%;
+  letter-spacing: 2%;
+  vertical-align: middle;
+}
+
+.seven {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 60px 40px;
+}
+.seven .card {
+  display: flex;
+  align-items: center;
+  gap: 150px;
+}
+.seven .card .cardtext {
+  display: flex;
+  flex-direction: column;
+  gap: 34px;
+}
+.seven .card .cardtext span {
+  font-family: DM Sans;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 26px;
+  color: #fff;
+  line-height: 48.1px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+.nine {
+  padding: 87px 67px;
+  background-color: #000312;
+  border-radius: 50px;
+  width: 1240px;
+  height: 900px;
+  top: 8295px;
+  left: 182px;
+  opacity: 1;
+  border-radius: 50px;
+}
+.nine h1 {
+  font-family: Montserrat;
+  font-weight: 700;
+  font-size: 54px;
+  color: #fff;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.nine span {
+  font-family: Montserrat;
+  font-weight: 700;
+  font-size: 54px;
+  color: #1400FF;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.nine {
+  margin-top: 100px;
+  margin-left: 130px;
+  display: flex;
+  align-items: center;
+  gap: 100px;
+}
+.nine .nineimg img {
+  width: 500px;
+}
+.nine .ninetext {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+.nine .inp {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.first img {
+  width: 1500px;
+}
+
+footer {
+  background-color: #000312;
+  display: flex;
+  align-self: start;
+  justify-content: space-between;
+  padding: 100px 80px;
+  margin-top: 100px;
+}
+footer .logot {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+footer h5 {
+  font-family: Plus Jakarta Sans;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 21.33px;
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 150%;
+  letter-spacing: -2%;
+  vertical-align: middle;
+}
+footer .right {
+  display: flex;
+  gap: 80px;
+}
+
+.end {
+  background-color: #000312;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 52px 80px;
+}
+.end p {
+  font-family: Plus Jakarta Sans;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 16px;
+  color: #fff;
+  line-height: 150%;
+  letter-spacing: -2%;
+  vertical-align: middle;
+  text-transform: capitalize;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  background-color: #000000;
+}
+
+a {
+  font-family: DM Sans;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  color: #FFFFFF;
+  line-height: 27.75px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  text-transform: capitalize;
+  text-decoration: none;
+}
+
+h2 {
+  font-family: Goldman;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 40px;
+  color: #FFFFFF;
+  line-height: 40px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+.text {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 42px 70px;
+}
+
+h4 {
+  font-family: Plus Jakarta Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  color: #A1A1A1;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+h5 {
+  font-family: Plus Jakarta Sans;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 32px;
+  color: #FFFFFF;
+  line-height: 150%;
+  letter-spacing: -3%;
+  vertical-align: middle;
+}
+
+h3 {
+  font-family: Plus Jakarta Sans;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 20px;
+  color: #FFFFFF;
+  line-height: 150%;
+  letter-spacing: -2%;
+  vertical-align: middle;
+}
+
+h6 {
+  font-family: Plus Jakarta Sans;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 20px;
+  color: #FFFFFF;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+/*# sourceMappingURL=main.css.map */

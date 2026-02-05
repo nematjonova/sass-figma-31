@@ -1,0 +1,104 @@
+.third{
+    display: flex;
+    align-items: center;
+    padding: 156px 50px;
+    gap: 40px;
+    .thirdtext{
+        display: flex;
+        flex-direction: column;
+        gap: 46px;
+    }
+    p{
+        font-family: Montserrat;
+font-weight: 400;
+font-style: Regular;
+font-size: 24px;
+color: #fff;
+line-height: 100%;
+letter-spacing: 2%;
+vertical-align: middle;
+    }
+
+    }
+
+.seven{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 40px;
+    .card{
+     display: flex;
+     align-items: center;
+     gap: 150px;
+     .cardtext{
+        display: flex;
+        flex-direction: column;
+        gap: 34px;
+        span{
+            font-family: DM Sans;
+font-weight: 500;
+font-style: Medium;
+font-size: 26px;
+color: #fff;
+line-height: 48.1px;
+letter-spacing: 0%;
+vertical-align: middle;
+
+        }
+     }
+    }
+}
+.nine{
+    padding: 87px 67px;
+    background-color: #000312;
+    border-radius: 50px;
+    width: 1240px;
+height: 900px;
+top: 8295px;
+left: 182px;
+opacity: 1;
+border-radius: 50px;
+h1{
+    font-family: Montserrat;
+font-weight: 700;
+font-size: 54px;
+color: #fff;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+span{
+    font-family: Montserrat;
+font-weight: 700;
+font-size: 54px;
+color: #1400FF;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+margin-top: 100px;
+margin-left: 130px;
+display: flex;
+align-items: center;
+gap: 100px;
+.nineimg{
+    img{
+        width: 500px;
+    }
+}
+.ninetext{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+.inp{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+}
+.first{
+   img{
+     width: 1500px;
+   }
+}
